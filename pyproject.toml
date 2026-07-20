@@ -1,0 +1,25 @@
+[project]
+name = "power-basis-kalman-filter"
+version = "0.1.0"
+description = "Sequential power-basis coefficient estimation with a Kalman filter"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "ipykernel"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
